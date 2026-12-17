@@ -68,5 +68,6 @@ python main.py
 
 ##  Reflexión sobre la modularización
 
-El desarrollo de este proyecto me permitió comprender que dividir un programa en módulos ayuda a organizar mejor el código y a identificar la función de cada parte. En nuestro sistema, Producto y Cliente representan los elementos del restaurante, Restaurante administra sus registros y main.py conecta los componentes para ejecutar el programa.
-Considero que separar las responsabilidades facilita comprender el funcionamiento del sistema y realizar modificaciones sin afectar todo el código. Esta actividad me permitió entender que un programa no solo debe funcionar correctamente, sino también tener una estructura clara que facilite su mantenimiento y permita ampliarlo en el futuro.
+El desarrollo de este proyecto me permitió comprender la importancia de organizar un programa mediante módulos, ya que esta práctica facilita la estructuración del código y delimita con claridad la responsabilidad de cada componente. En el sistema implementado, las clases Producto y Cliente modelan las entidades principales del restaurante, mientras que la clase Restaurante gestiona sus registros y main.py integra estos módulos para ejecutar la aplicación.
+
+A través de esta experiencia, comprobé que separar las responsabilidades vuelve el código más ordenado, comprensible y fácil de escalar. Asimismo, entendí que la modularización no solo agiliza el desarrollo inicial, sino que simplifica el mantenimiento y permite incorporar nuevas funcionalidades sin afectar el funcionamiento de los demás componentes.
