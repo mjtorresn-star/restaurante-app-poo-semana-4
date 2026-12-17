@@ -112,7 +112,7 @@ Al ejecutar el programa, se obtiene la siguiente salida en consola:
 ```text
 === PRODUCTOS DEL RESTAURANTE ===
 Pizza familiar - $20.0
-Jugo natural - $1.5
+Jugo natural - $1.50
 
 === CLIENTES REGISTRADOS ===
 Erika
