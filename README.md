@@ -40,7 +40,7 @@ restaurante_app/
 - **restaurante.py:** contiene la clase `Restaurante`, encargada de administrar los productos y clientes registrados.
 - **main.py:** importa las clases, crea los objetos y ejecuta el programa.
 
-## 🔄 Funcionamiento General
+##  Funcionamiento General
 
 El programa realiza las siguientes acciones:
 
