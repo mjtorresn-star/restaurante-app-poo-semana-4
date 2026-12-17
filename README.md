@@ -19,17 +19,23 @@ El proyecto está organizado en módulos para distribuir el código y asignar re
 ## 2. Estructura del Proyecto
 
 ```text
-restaurante_app/
+restaurante-app-poo-semana-4/
 │
-├── modelos/
-│   ├── producto.py
-│   └── cliente.py
+├── restaurante_app/
+│   │
+│   ├── modelos/
+│   │   ├── producto.py
+│   │   └── cliente.py
+│   │
+│   ├── servicios/
+│   │   └── restaurante.py
+│   │
+│   └── main.py
 │
-├── servicios/
-│   └── restaurante.py
-│
-└── main.py
+└── README.md
 ```
+
+### Descripción de los archivos
 
 | Archivo o carpeta | Función |
 |---|---|
@@ -101,10 +107,12 @@ python main.py
 
 ## 6. Salida Esperada
 
+Al ejecutar el programa, se obtiene la siguiente salida en consola:
+
 ```text
 === PRODUCTOS DEL RESTAURANTE ===
-Pizza familiar - $20.00
-Jugo natural - $1.50
+Pizza familiar - $20.0
+Jugo natural - $1.5
 
 === CLIENTES REGISTRADOS ===
 Erika
